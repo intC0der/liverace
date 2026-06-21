@@ -1,0 +1,10 @@
+{
+  "name": "chat-racer-renderer",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Chat Racer renderer + game core (Phase A: client-side, mock input)",
+  "scripts": {
+    "sim": "node src/sim/simulate.js"
+  }
+}

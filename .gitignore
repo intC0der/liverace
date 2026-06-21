@@ -1,0 +1,24 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# .NET (server, Phase B)
+bin/
+obj/
+*.user
+
+# Secrets / local config — NEVER commit keys (see plan §7)
+appsettings.Local.json
+.env
+*.secret.json
+
+# Build artifacts
+dist/
+build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
